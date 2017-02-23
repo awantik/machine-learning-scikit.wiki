@@ -2,7 +2,7 @@
 * Machine Learning
 * Supervised Machine Learning
 * Unsupervised Machine Learning
-* Re-enforcement 
+* Rreinforcement Machine Learning
 * Machine Learning Tasks
 * Performance measure, bias & variance
 
