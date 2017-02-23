@@ -1,3 +1,19 @@
+###Understanding Machine Learning
+* Machine Learning
+* Supervised Machine Learning
+* Unsupervised Machine Learning
+* Re-enforcement 
+* Machine Learning Tasks
+* Performance measure, bias & variance
+
+###Conditioning for Scikit
+* NumPy
+* Pandas
+* SciPy
+* Pandas
+* Matplotlib
+* Bokeh
+
 ###Linear Regression
 * Simple linear regression
 * Evaluating the fitness of a model with a cost function
