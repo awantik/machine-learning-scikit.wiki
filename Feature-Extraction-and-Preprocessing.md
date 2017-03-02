@@ -1,4 +1,4 @@
-** So far, we have played around with simple numeric explanatory variables, such as the diameter of a pizza. Many machine learning problems require learning from observations of categorical/qualitative variables, text, or images. **
+**So far, we have played around with simple numeric explanatory variables, such as the diameter of a pizza. Many machine learning problems require learning from observations of categorical/qualitative variables, text, or images.**
 
 ###Extracting features from categorical variables
 * Many machine learning problems have categorical, or nominal, rather than continuous features. For example, an application that predicts a job's salary based on its description might use categorical features such as the job's location. 
