@@ -1,6 +1,6 @@
 **So far, we have played around with simple numeric explanatory variables, such as the diameter of a pizza. Many machine learning problems require learning from observations of categorical/qualitative variables, text, or images.**
 
-###Extracting features from categorical variables
+##Extracting features from categorical variables
 * Many machine learning problems have categorical, or nominal, rather than continuous features. For example, an application that predicts a job's salary based on its description might use categorical features such as the job's location. 
 * Categorical variables are commonly encoded using **one-of-K** or **one-hot** encoding, in which the explanatory variable is encoded using one binary feature for each of the variable's possible values.
 
@@ -10,3 +10,23 @@
 * One-hot encoding represents this explanatory variable using one binary feature for each of the three possible cities.
 
 ***
+
+###Extracting features from text
+
+* **The bag-of-words representation** Bag-of-words can be thought of as an extension to one-hot encoding. 
+    - It creates one feature for each word of interest in the text. 
+    - The bag-of-words model is motivated by the intuition that documents containing similar words often have similar meanings. 
+    - The bag-of-words model can be used effectively for document classification and retrieval despite the limited information that it encodes.
+
+> **Jargon Alert**
+> Corpus - Collection of documents
+> Vocabulary - Unique words of corpus
+> Dimension - The number of elements that comprise a feature vector is called the vector's dimension. A dictionary maps the
+> vocabulary to indices in the feature vector.
+
+Assume that we are using a corpus of news articles instead of our toy corpus.
+Our dictionary may now have hundreds of thousands of unique words instead of only twelve. 
+The feature vectors representing the articles will each have hundreds of thousands of elements, and many of the elements will be zero. 
+Most sports articles will not have any of the words particular to finance articles and most culture articles
+will not have any of the words particular to articles about finance. 
+High-dimensional feature vectors that have many zero-valued elements are called sparse vectors. 
