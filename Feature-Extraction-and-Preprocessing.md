@@ -35,3 +35,21 @@
 * The second problem is known as the curse of dimensionality, or the Hughes effect. As the feature space's dimensionality increases, more training data is required to ensure that there are enough training instances with each combination of the
 feature's values. If there are insufficient training instances for a feature, the algorithm may overfit noise in the training data and fail to generalize.
 
+###Stop-word filtering
+Remove words that are common to most of the documents in the corpus. These words, called stop words, include determiners such as the, a, and an; auxiliary verbs such as do, be, and will; and prepositions such as on, around, and beneath.
+
+
+###Stemming and lemmatization
+* Number of stop words may be limited. 
+* Stemming & Lemmatization are techniques to reduce further dimension.
+* Stemming and lemmatization are two strategies to condense inflected and derived forms of a
+word into a single feature. junps & junping into jump.
+
+corpus = [
+'I am gathering ingredients for the sandwich.',
+'There were many wizards at the gathering.'
+]
+
+* In the first sentence gathering is a verb, and its lemma is gather. 
+* In the second sentence gathering is a noun, and its lemma is gathering. 
+* We will use the Natural Language Tool Kit (NTLK) to stem and lemmatize the corpus.
