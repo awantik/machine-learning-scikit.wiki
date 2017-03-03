@@ -24,9 +24,8 @@
 > Dimension - The number of elements that comprise a feature vector is called the vector's dimension. A dictionary maps the
 > vocabulary to indices in the feature vector.
 
-Assume that we are using a corpus of news articles instead of our toy corpus.
-Our dictionary may now have hundreds of thousands of unique words instead of only twelve. 
-The feature vectors representing the articles will each have hundreds of thousands of elements, and many of the elements will be zero. 
-Most sports articles will not have any of the words particular to finance articles and most culture articles
-will not have any of the words particular to articles about finance. 
-High-dimensional feature vectors that have many zero-valued elements are called sparse vectors. 
+* Assume that we are using a corpus of news articles instead of our toy corpus.
+* Our dictionary may now have hundreds of thousands of unique words instead of only twelve. 
+* The feature vectors representing the articles will each have hundreds of thousands of elements, and many of the elements will be zero. 
+* Most sports articles will not have any of the words particular to finance articles and most culture articles will not have any of the words particular to articles about finance. 
+* High-dimensional feature vectors that have many zero-valued elements are called sparse vectors. 
