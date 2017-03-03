@@ -29,3 +29,9 @@
 * The feature vectors representing the articles will each have hundreds of thousands of elements, and many of the elements will be zero. 
 * Most sports articles will not have any of the words particular to finance articles and most culture articles will not have any of the words particular to articles about finance. 
 * High-dimensional feature vectors that have many zero-valued elements are called sparse vectors. 
+
+####Problems
+* The first problem is that high-dimensional vectors require more memory than smaller vectors.
+* The second problem is known as the curse of dimensionality, or the Hughes effect. As the feature space's dimensionality increases, more training data is required to ensure that there are enough training instances with each combination of the
+feature's values. If there are insufficient training instances for a feature, the algorithm may overfit noise in the training data and fail to generalize.
+
