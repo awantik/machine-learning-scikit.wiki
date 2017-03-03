@@ -40,3 +40,10 @@ This will help you avoid overfiting and will perform, at the same time, features
 Finally you might ask: OK I have everything now. How can I tune in the regularization term λλ?
 
 One possible answer is to use cross-validation: you divide your training data, you train your model for a fixed value of λλ and test it on the remaining subsets and repeat this procedure while varying λλ. Then you select the best λλ that minimizes your loss function.
+
+
+###Entire Process considering single variable
+* Use train_data to find out hypothesis/function for different degrees.
+  - Various algorithms like GD,SGD etc. is used to find out best parameters for a particular degree of hypothesis. (ax + c), a & c are parameters.
+* Use test_data to find out score/RSS of various hypothesis.
+* Find the best hypothesis using the score.
