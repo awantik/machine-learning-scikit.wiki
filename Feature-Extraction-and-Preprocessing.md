@@ -53,3 +53,5 @@ corpus = [
 * In the first sentence gathering is a verb, and its lemma is gather. 
 * In the second sentence gathering is a noun, and its lemma is gathering. 
 * We will use the Natural Language Tool Kit (NTLK) to stem and lemmatize the corpus.
+
+
